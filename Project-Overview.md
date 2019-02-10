@@ -1,4 +1,4 @@
-In this project, data was taken from the Microsoft Malware Classification Challenge. The uncompressed data is nearly about half terabyte. The data is in hexadecimal format, can be found from following Google Storage Path. gs://uga-dsp/project1/files Here, We are trying to classify this data into one of the several possible malware families. There are 9 classes of malware, and each instance of malware has only of the following categories.
+In this project, data was taken from the Microsoft Malware Classification Challenge. The uncompressed data is nearly about half terabyte. The data files are in two formats: hexadecimal format and asm format which can be found from following Google Storage Path. gs://uga-dsp/project1/files Here, We are trying to classify this data into one of the several possible malware families. There are 9 classes of malware, and each instance of malware has only of the following categories.
 
 1. Ramnit
 2. Lollipop
@@ -10,14 +10,14 @@ In this project, data was taken from the Microsoft Malware Classification Challe
 8. Obfuscator.ACY
 9. Gatak
 
-Each of the file looks something like as follows:\
-...\
-00401060 53 8F 48 00 A9 88 40 00 04 4E 00 00 F9 31 4F 00\
-00401070 1D 99 02 47 D5 4F 00 00 03 05 B5 42 CE 88 65 43\
-00401080 6F 3D 4D 00 77 73 CD 47 21 A5 F0 48 87 8E 4A 00\
-...
+Each of the binaryHex file looks something like as follows:
+![](https://github.com/dsp-uga/Team-Zentyal-P1/blob/master/images/Byte_File_Example.jpg)
 
-The first hexadecimal token of each line, looking something like 00401060, is just the line pointer and can be safely ignored (as these will appear throughout many of the files, not unlike articles in natural language). The other hexadecimal pairs, however, are the code of the malware instance itself and should be used to predict the malware’s family. 
+The first hexadecimal token of each line, looking something like 00401000, is just the line pointer and can be safely ignored (as these will appear throughout many of the files, not unlike articles in natural language). The other hexadecimal pairs, however, are the code of the malware instance itself and should be used to predict the malware’s family. 
+
+Each of the asm file looks something like as follows:
+ 
+![](https://github.com/dsp-uga/Team-Zentyal-P1/blob/master/images/Asm_File_Example.jpg)
 
 Each binary file is independently identified by its hash, such as 01SuzwMJEIXsK7A8dQbl. The files are named with their hashes (and have “.bytes” file extensions, after the hash; so a full filename would look like 01SuzwMJEIXsK7A8dQbl.bytes); in a different directory are text files that contain these hashes, one per line, to indicate which files (or documents)
 are part of which dataset. The dataset definitions are located here:
