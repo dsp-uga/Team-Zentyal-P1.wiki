@@ -17,6 +17,6 @@ Google Cloud Platform provides Infrastructure as a service, Platform as a servic
 
 PySpark has been released in order to support the collaboration of Apache Spark and Python, it actually is a Python API for Spark. In addition, PySpark, helps you interface with Resilient Distributed Datasets (RDDs) in Apache Spark and Python programming language. [(click here for detailed information about PySpark)](https://databricks.com/glossary/pyspark)
 
-### Jupyter [(click here to download)](https://jupyter.org/install)
+### Jupyter Notebook [(click here to download)](https://jupyter.org/install)
 
 Jupyter Notebook (formerly IPython Notebooks) is a web-based interactive computational environment for creating Jupyter notebooks documents. The "notebook" term can colloquially make reference to many different entities, mainly the Jupyter web application, Jupyter Python web server, or Jupyter document format depending on context. A Jupyter Notebook document is a JSON document, following a versioned schema, and containing an ordered list of input/output cells which can contain code, text (using Markdown), mathematics, plots and rich media, usually ending with the ".ipynb" extension.  [(click here for detailed information about Jupyter Notebook)](https://en.wikipedia.org/wiki/Project_Jupyter#Jupyter_Notebook)
