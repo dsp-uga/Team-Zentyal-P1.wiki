@@ -45,3 +45,12 @@ A regex based tokenizer that extracts tokens either by using the provided regex 
   to_lower_case = TRUE, uid = random_string("regex_tokenizer_"), ...)`
 
 For more details click [here](https://spark.rstudio.com/reference/ft_regex_tokenizer/) and [here.](https://spark.apache.org/docs/1.6.2/api/java/org/apache/spark/ml/feature/RegexTokenizer.html)
+
+### References 
+https://spark.apache.org/docs/2.1.0/ml-features.html#countvectorizer
+
+https://towardsdatascience.com/the-random-forest-algorithm-d457d499ffcd
+
+https://spark.rstudio.com/reference/ft_regex_tokenizer/
+
+https://spark.apache.org/docs/1.6.2/api/java/org/apache/spark/ml/feature/RegexTokenizer.html
