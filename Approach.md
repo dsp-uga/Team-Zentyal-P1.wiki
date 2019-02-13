@@ -16,5 +16,5 @@ For the second approach, we used the opcode n-gram analysis. For preprocessing, 
 
 ![](https://github.com/dsp-uga/Team-Zentyal-P1/blob/master/images/Random_Forest_asm_small.jpeg)
 
-On the large dataset the model was changed to have number of trees as 50 and depth 25. We got accuracy of
+On the large dataset the model was changed to have number of trees as 50 and depth 25. We got accuracy of 98.45
 
